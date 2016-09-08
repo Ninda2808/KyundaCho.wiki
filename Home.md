@@ -1,0 +1,3 @@
+Welcome to the KyundaCho wiki!
+
+hai, saya ninda. Saya menjadi member di github ini untuk menyapa kalian semua yang mampir ke akun saya dan juga saya akan sedikit mempublis penelitian saya untuk tugas akhir kuliah. mohon doa dan bantuannya yah supaya saya bisa menyelesaikan penelitian saya yang insya allah akan di seminarkan pada akhir oktober 2016 mendatang. Saya akan meneliti menggunakan plugin InaSafe dan QGIS tentang penanggulangan bencana banjir di kota Denpasar, Bali. Terimakasih
